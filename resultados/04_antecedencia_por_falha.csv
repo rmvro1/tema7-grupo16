@@ -1,0 +1,97 @@
+id_maquina,hora,tipo_falha,antecipada,antecedencia_h,abordagem
+M10,15,PWF,False,,Regras
+M10,25,PWF,True,10.0,Regras
+M10,47,TWF,True,22.0,Regras
+M10,142,BRG,True,24.0,Regras
+M10,160,TWF,True,24.0,Regras
+M10,262,BRG,True,24.0,Regras
+M10,266,HDF,True,24.0,Regras
+M10,272,PWF,True,24.0,Regras
+M10,281,TWF,True,24.0,Regras
+M10,317,PWF,False,,Regras
+M10,347,PWF,True,6.0,Regras
+M10,364,BRG,True,23.0,Regras
+M10,392,TWF,True,24.0,Regras
+M11,1,HDF,False,,Regras
+M11,52,TWF,True,24.0,Regras
+M11,55,PWF,True,24.0,Regras
+M11,88,BRG,True,22.0,Regras
+M11,159,HDF,True,21.0,Regras
+M11,164,TWF,True,24.0,Regras
+M11,277,BRG,True,24.0,Regras
+M11,279,TWF,True,24.0,Regras
+M11,396,TWF,True,24.0,Regras
+M12,68,TWF,True,24.0,Regras
+M12,129,BRG,True,24.0,Regras
+M12,171,TWF,True,18.0,Regras
+M12,180,PWF,True,24.0,Regras
+M12,274,BRG,True,21.0,Regras
+M12,277,TWF,True,24.0,Regras
+M12,286,HDF,True,24.0,Regras
+M12,353,HDF,False,,Regras
+M12,394,TWF,True,24.0,Regras
+M12,395,BRG,True,24.0,Regras
+M10,15,PWF,False,,Random Forest
+M10,25,PWF,False,,Random Forest
+M10,47,TWF,True,22.0,Random Forest
+M10,142,BRG,True,24.0,Random Forest
+M10,160,TWF,True,24.0,Random Forest
+M10,262,BRG,True,24.0,Random Forest
+M10,266,HDF,True,24.0,Random Forest
+M10,272,PWF,True,24.0,Random Forest
+M10,281,TWF,True,24.0,Random Forest
+M10,317,PWF,False,,Random Forest
+M10,347,PWF,True,3.0,Random Forest
+M10,364,BRG,True,20.0,Random Forest
+M10,392,TWF,True,23.0,Random Forest
+M11,1,HDF,False,,Random Forest
+M11,52,TWF,True,24.0,Random Forest
+M11,55,PWF,True,24.0,Random Forest
+M11,88,BRG,True,17.0,Random Forest
+M11,159,HDF,True,23.0,Random Forest
+M11,164,TWF,True,24.0,Random Forest
+M11,277,BRG,True,24.0,Random Forest
+M11,279,TWF,True,24.0,Random Forest
+M11,396,TWF,True,24.0,Random Forest
+M12,68,TWF,True,24.0,Random Forest
+M12,129,BRG,True,24.0,Random Forest
+M12,171,TWF,True,20.0,Random Forest
+M12,180,PWF,True,24.0,Random Forest
+M12,274,BRG,True,21.0,Random Forest
+M12,277,TWF,True,24.0,Random Forest
+M12,286,HDF,True,24.0,Random Forest
+M12,353,HDF,True,2.0,Random Forest
+M12,394,TWF,True,24.0,Random Forest
+M12,395,BRG,True,24.0,Random Forest
+M10,15,PWF,False,,Híbrido
+M10,25,PWF,True,10.0,Híbrido
+M10,47,TWF,True,22.0,Híbrido
+M10,142,BRG,True,24.0,Híbrido
+M10,160,TWF,True,24.0,Híbrido
+M10,262,BRG,True,24.0,Híbrido
+M10,266,HDF,True,24.0,Híbrido
+M10,272,PWF,True,24.0,Híbrido
+M10,281,TWF,True,24.0,Híbrido
+M10,317,PWF,False,,Híbrido
+M10,347,PWF,True,3.0,Híbrido
+M10,364,BRG,True,20.0,Híbrido
+M10,392,TWF,True,23.0,Híbrido
+M11,1,HDF,False,,Híbrido
+M11,52,TWF,True,24.0,Híbrido
+M11,55,PWF,True,24.0,Híbrido
+M11,88,BRG,True,18.0,Híbrido
+M11,159,HDF,True,23.0,Híbrido
+M11,164,TWF,True,24.0,Híbrido
+M11,277,BRG,True,24.0,Híbrido
+M11,279,TWF,True,24.0,Híbrido
+M11,396,TWF,True,24.0,Híbrido
+M12,68,TWF,True,24.0,Híbrido
+M12,129,BRG,True,24.0,Híbrido
+M12,171,TWF,True,20.0,Híbrido
+M12,180,PWF,True,24.0,Híbrido
+M12,274,BRG,True,21.0,Híbrido
+M12,277,TWF,True,24.0,Híbrido
+M12,286,HDF,True,24.0,Híbrido
+M12,353,HDF,True,2.0,Híbrido
+M12,394,TWF,True,24.0,Híbrido
+M12,395,BRG,True,24.0,Híbrido

@@ -1,0 +1,3 @@
+modelo,precisao,recall,F1,exatidao,alarmes_falsos,falhas_perdidas,TP,AUC_ROC,AUC_PR
+Regras críticas (imediata),0.15816326530612246,0.96875,0.2719298245614035,0.8616666666666667,165,1,31,,
+Regras todas (antecipada 24 h),0.76953125,0.7635658914728682,0.7665369649805448,0.8,118,122,394,,
